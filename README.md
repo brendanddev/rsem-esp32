@@ -1,2 +1,2 @@
-# Interactive-Quote-Web-App
-Sessions, Cookies, Database,
+# Room Signal and Environment Monitor (ESP32)
+
